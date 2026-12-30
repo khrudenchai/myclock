@@ -1,0 +1,6 @@
+{
+  "name": "ห้องเรียนนาฬิกา ป.2",
+  "description": "สื่อการสอนการใช้นาฬิกาแบบเข็มสำหรับนักเรียนชั้น ป.2 พร้อมนาฬิกาจำลองแบบโต้ตอบ บทเรียนกลางวัน-กลางคืน แบบฝึกหัดจับเวลา และเสียงเอฟเฟกต์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
